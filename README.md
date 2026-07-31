@@ -472,7 +472,6 @@ lingoapp offers a **7-day free trial** with two billing options:
 
 ### Getting Help
 
-- Join the [Discord community](https://www.andreastrolle.com/)
 - Check the [Supabase docs](https://supabase.com/docs)
 - Review [Expo documentation](https://docs.expo.dev/)
 
@@ -513,8 +512,7 @@ This project is licensed under the **MIT License** — see the [LICENSE.md](LICE
 - [OpenRouter](https://openrouter.ai/) — Unified API for LLM providers
 - [React Navigation](https://reactnavigation.org/) — Navigation library for React Native
 - [React Native Reanimated](https://docs.swm.cc/react-native-reanimated/) — Smooth animations
-- [sonner-native](https://github.com/nandor-halasz/sonner-native) — Toast notifications
 
 ---
 
-_Made with ❤️ for Mandarin learners worldwide._
+_Made with ❤️ for lingoapp learners worldwide._
