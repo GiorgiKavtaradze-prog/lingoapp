@@ -132,7 +132,6 @@ export default function LessonsContent() {
               In reviews
             </ThemedText>
           </TouchableOpacity>
-
           <View style={styles.headerRight}>
             <TouchableOpacity style={styles.statItem}>
               <View style={styles.statValueContainer}>
@@ -156,14 +155,12 @@ export default function LessonsContent() {
               </ThemedText>
             </TouchableOpacity>
           </View>
-
           <View
             style={[
               styles.headerSeparator,
               { backgroundColor: Colors.borderColor },
             ]}
           />
-
           <View style={styles.headerRight}>
             <TouchableOpacity style={styles.statItem}>
               <View style={styles.statValueContainer}>
@@ -188,8 +185,6 @@ export default function LessonsContent() {
             </TouchableOpacity>
           </View>
         </View>
-
-        {/* Main content */}
         <ScrollView
           contentContainerStyle={styles.scrollContainer}
           showsVerticalScrollIndicator={false}
@@ -204,11 +199,9 @@ export default function LessonsContent() {
                   {chapter.title}
                 </ThemedText>
               </View>
-
               <View style={styles.lessonsWrapper}>
                 {chapter.lessons.map(renderLessonNode)}
               </View>
-
               {chapter.review && (
                 <TouchableOpacity
                   style={[

@@ -67,7 +67,6 @@ export function FeedbackView({
           )}
         </View>
       </View>
-      {/* Transcription feedback */}
       {transcription && (
         <View style={styles.transcriptionContainer}>
           <View style={styles.transcriptionRow}>
@@ -92,8 +91,6 @@ export function FeedbackView({
           </View>
         </View>
       )}
-
-      {/* Show correct answer after max attempts */}
       {showCorrectAnswer && (
         <View style={styles.correctAnswerSection}>
           <View style={styles.correctAnswerHeader}>
@@ -126,8 +123,6 @@ export function FeedbackView({
           </View>
         </View>
       )}
-
-      {/* Action buttons */}
       <View style={styles.buttonContainer}>
         {showRetryButton ? (
           <>
@@ -170,8 +165,6 @@ export function FeedbackView({
           </TouchableOpacity>
         )}
       </View>
-
-      {/* Attempt indicator */}
       {!isCorrect && attemptCount > 0 && attemptCount < maxAttempts && (
         <View style={styles.attemptIndicator}>
           <View style={styles.attemptDots}>

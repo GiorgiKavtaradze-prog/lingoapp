@@ -23,7 +23,6 @@ function RootLayoutNav() {
     SpaceMono: require("../assets/fonts/SpaceMono-Regular.ttf"),
   });
 
-  // Handle deep linking for magic links
   useDeepLinking();
 
   useEffect(() => {

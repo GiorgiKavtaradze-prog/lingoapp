@@ -37,7 +37,6 @@ export default function ListeningMultipleChoiceMode({
       >
         {options.map((option) => {
           const isSelected = selectedOption === option.id;
-
           return (
             <Pressable
               key={option.id}

@@ -164,7 +164,6 @@ export default function OnboardingScreen() {
       <ThemedText style={styles.subtitle}>
         Your name will be used to personalize your lessons.
       </ThemedText>
-
       <TextInput
         style={[styles.input, { color: colors.text, borderColor: colors.icon }]}
         placeholder="Your Name"
@@ -175,13 +174,11 @@ export default function OnboardingScreen() {
       />
     </View>
   );
-
   const renderStep1Level = () => (
     <View style={styles.stepContainer}>
       <ThemedText type="title" style={styles.title}>
         How much Chinese do you know?
       </ThemedText>
-
       <ScrollView
         contentContainerStyle={{ rowGap: 16 }}
         style={{ marginTop: 20 }}
@@ -214,21 +211,18 @@ export default function OnboardingScreen() {
       </ScrollView>
     </View>
   );
-
   const renderStep2Motivation = () => (
     <View style={styles.stepContainer}>
       <ThemedText type="title" style={styles.title}>
         Why are you learning Chinese?
       </ThemedText>
       <ThemedText style={styles.subtitle}>Select all the apply.</ThemedText>
-
       <ScrollView
         contentContainerStyle={{ rowGap: 16 }}
         style={{ marginTop: 10 }}
       >
         {MOTIVATIONS.map((m) => {
           const isSelected = motivations.includes(m.id);
-
           return (
             <TouchableOpacity
               key={m.id}
@@ -261,18 +255,15 @@ export default function OnboardingScreen() {
       </ScrollView>
     </View>
   );
-
   const renderStep3Interests = () => (
     <View style={styles.stepContainer}>
       <ThemedText type="title" style={styles.title}>
         What are you interested in?
       </ThemedText>
       <ThemedText style={styles.subtitle}>Select all the apply.</ThemedText>
-
       <View style={styles.tagsContainer}>
         {INTERESTS.map((i) => {
           const isSelected = selectedInterests.includes(i);
-
           return (
             <TouchableOpacity
               key={i}
@@ -296,7 +287,6 @@ export default function OnboardingScreen() {
       </View>
     </View>
   );
-
   return (
     <SafeAreaView
       style={[styles.container, { backgroundColor: colors.background }]}
@@ -336,7 +326,6 @@ export default function OnboardingScreen() {
             {step === 3 && renderStep3Interests()}
           </Animated.View>
         </View>
-
         <View style={[styles.footer, { zIndex: 10 }]}>
           <TouchableOpacity
             style={[
@@ -356,7 +345,6 @@ export default function OnboardingScreen() {
           </TouchableOpacity>
         </View>
       </KeyboardAvoidingView>
-
       <Paywall
         visible={showPaywall}
         onClose={() => router.replace("/lessons")}

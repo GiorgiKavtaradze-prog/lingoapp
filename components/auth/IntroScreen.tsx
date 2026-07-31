@@ -174,12 +174,6 @@ export default function IntroScreen() {
       animateTextIn();
     }, 300);
 
-    // Wait 3.5s (reading time)
-    // Start fade out
-    // Wait 0.5s (animation time)
-    // Change word (invisible)
-    // Wait 0.15s (small pause)
-    // Start fade in
     const cycleInterval = setInterval(() => {
       animateScriptOut();
       setTimeout(() => {
@@ -249,7 +243,6 @@ export default function IntroScreen() {
           <Text style={styles.rating}>Start today</Text>
         </View>
       </View>
-
       <View style={styles.buttonsContainer}>
         <Pressable
           style={styles.loginButton}
@@ -309,31 +302,24 @@ export default function IntroScreen() {
         style={[StyleSheet.absoluteFill, { width, height }]}
         contentFit="cover"
       />
-
-      {/* Overlay */}
       <View
         style={[
           StyleSheet.absoluteFill,
           { backgroundColor: "rgba(0, 0, 0, 0.4)", zIndex: 20 },
         ]}
       />
-
-      {/* Hero Text Section */}
       <View style={styles.heroTextContainer}>
         <Animated.View
           style={[styles.mainTextContainer, mainTextAnimatedStyle]}
         >
           <Text style={styles.heroTextMain}>{mainTextWords.join(" ")}</Text>
         </Animated.View>
-
         <Animated.View style={scriptTextAnimatedStyle}>
           <Text style={styles.heroTextScript}>
             {scriptPhrases[currentPhraseIndex]}
           </Text>
         </Animated.View>
       </View>
-
-      {/* Sliding menu with dynamic height */}
       <GestureDetector gesture={panGesture}>
         <Animated.View
           style={[
@@ -345,7 +331,6 @@ export default function IntroScreen() {
           <Pressable style={styles.handleContainer} onPress={handlePress}>
             <View style={styles.handle} />
           </Pressable>
-
           <View style={styles.menuContent}>
             {currentView === "login" ? renderLoginView() : renderEmailView()}
           </View>

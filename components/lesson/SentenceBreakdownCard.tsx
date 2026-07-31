@@ -208,26 +208,22 @@ export default function SentenceBreakdownCard({
         >
           <View style={styles.handle}></View>
         </Pressable>
-
         <View style={styles.peekContent}>
           <Ionicons name="help-circle-outline" size={24} color="#9ca3af" />
           <ThemedText style={styles.peekText}>
             Swipe up for detailed help
           </ThemedText>
         </View>
-
         <ScrollView
           style={styles.fullContent}
           showsVerticalScrollIndicator={false}
         >
           <ThemedText style={styles.title}>Sentence Breakdown</ThemedText>
-
           <View style={styles.wordHintContainer}>
             <ThemedText style={styles.wordHintText}>
               Tap any word to see its meaning
             </ThemedText>
           </View>
-
           <View style={styles.breakdownItem}>
             <View style={{ flexDirection: "row", alignItems: "center" }}>
               <ThemedText style={styles.label}>Pinyin:</ThemedText>
@@ -264,7 +260,6 @@ export default function SentenceBreakdownCard({
           </View>
         </ScrollView>
       </Pressable>
-
       {tooltip?.visible && (
         <View
           style={[
@@ -312,8 +307,8 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: -8 },
     shadowOpacity: 0.08,
     shadowRadius: 12,
-    elevation: 8, // lowered so it sits behind the result
-    zIndex: 0, // ensure this is lower than the result overlay
+    elevation: 8,
+    zIndex: 0,
   },
   handleContainer: {
     alignItems: "center",
@@ -334,7 +329,7 @@ const styles = StyleSheet.create({
   peekText: {
     marginLeft: 8,
     fontSize: 16,
-    color: Colors.subduedTextColor, // Gray-500
+    color: Colors.subduedTextColor,
     fontWeight: "500",
   },
   fullContent: {
@@ -344,7 +339,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 20,
     fontWeight: "bold",
-    color: "#1c1c1e", // Dark text
+    color: "#1c1c1e",
     marginBottom: 5,
   },
   breakdownItem: {
@@ -352,7 +347,7 @@ const styles = StyleSheet.create({
   },
   label: {
     fontSize: 14,
-    color: Colors.subduedTextColor, // Gray-500
+    color: Colors.subduedTextColor,
     textTransform: "uppercase",
   },
   interactiveSentenceContainer: {
@@ -383,7 +378,7 @@ const styles = StyleSheet.create({
   },
   tooltipContainer: {
     position: "absolute",
-    backgroundColor: "#f3f4f6", // Light gray
+    backgroundColor: "#f3f4f6",
     borderRadius: 8,
     paddingVertical: 8,
     paddingHorizontal: 12,
