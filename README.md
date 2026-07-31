@@ -2,12 +2,6 @@
 
 ![lingoapp Banner](assets/images/thumbnail.jpg)
 
-> **Master spoken lingoapp through structured lessons, listening drills, and real-time AI roleplay conversations.**
-
-[![Watch the Demo](https://img.shields.io/badge/Demo-Watch%20Video-red?logo=youtube)](https://youtu.be/lpFcNQpH81Q)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord)](https://www.andreastrolle.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
-
 ---
 
 ## Table of Contents
