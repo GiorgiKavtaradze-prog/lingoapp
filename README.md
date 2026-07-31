@@ -1,6 +1,6 @@
 # lingoapp
 
-![lingoapp Banner](assets/images/thumbnail.png)
+![lingoapp Banner](assets/images/thumbnail.jpg)
 
 > **Master spoken lingoapp through structured lessons, listening drills, and real-time AI roleplay conversations.**
 
