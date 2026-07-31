@@ -227,7 +227,6 @@ export default function ConversationMode({
       return;
     }
 
-    // Stop + send audio
     try {
       const recording = recordingRef.current;
       if (!recording) {
@@ -328,7 +327,6 @@ export default function ConversationMode({
         style={{ flex: 1, backgroundColor: Colors.light.background }}
         behavior={Platform.OS === "ios" ? "padding" : "height"}
       >
-        {/* Header */}
         <View
           style={[
             styles.header,
@@ -370,8 +368,6 @@ export default function ConversationMode({
             </TouchableOpacity>
           </View>
         </View>
-
-        {/* Chat area */}
         <ScrollView
           ref={scrollViewRef}
           contentContainerStyle={styles.chatContainer}
@@ -451,8 +447,6 @@ export default function ConversationMode({
             </View>
           )}
         </ScrollView>
-
-        {/* Input Area */}
         <View
           style={[
             styles.inputContainer,
@@ -503,8 +497,6 @@ export default function ConversationMode({
           </TouchableOpacity>
         </View>
       </KeyboardAvoidingView>
-
-      {/* Conversation complete modal */}
       <Modal
         visible={conversationComplete}
         transparent={true}
@@ -547,7 +539,6 @@ export default function ConversationMode({
             </TouchableOpacity>
           </Animated.View>
         </View>
-
         <ConfettiCannon
           ref={confettiRef}
           count={200}

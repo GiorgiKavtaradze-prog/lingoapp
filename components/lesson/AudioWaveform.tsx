@@ -6,7 +6,6 @@ export default function AudioWaveform({ isPlaying }: { isPlaying: boolean }) {
     Array.from({ length: 20 }, () => new Animated.Value(0.3)),
   ).current;
 
-  // Simulated visualization
   useEffect(() => {
     if (isPlaying) {
       const animations = waveAnims.map((anim) => {

@@ -70,8 +70,6 @@ export default function LessonContent({
     [questions, currentQuestionIndex],
   );
   const [isSpeechPlaying, setIsSpeechPlaying] = useState(false);
-
-  // Lesson completion
   const [showCompleteScreen, setShowCompleteScreen] = useState(false);
   const [lessonStats, setLessonStats] = useState<LessonStats | null>(null);
   const [questionAttempts, setQuestionAttempts] = useState<
@@ -79,8 +77,7 @@ export default function LessonContent({
   >({});
   const [correctAnswersCount, setCorrectAnswersCount] = useState(0);
   const [wrongQuestions, setWrongQuestions] = useState<Set<number>>(new Set());
-
-  const fadeAnim = useRef(new Animated.Value(0)).current; // Opacity pinyin/hanzi
+  const fadeAnim = useRef(new Animated.Value(0)).current;
   const scaleAnim = useRef(new Animated.Value(1)).current;
   const optionsAnimValue = useRef(new Animated.Value(0)).current;
   const audioSectionAnimHeight = useRef(new Animated.Value(400)).current;
@@ -89,9 +86,7 @@ export default function LessonContent({
   const listeningOpacity = useRef(new Animated.Value(0)).current;
   const listeningScale = useRef(new Animated.Value(0.95)).current;
   const [hasStartedFirstPlay, setHasStartedFirstPlay] = useState(false);
-
   const progress = ((currentQuestionIndex + 1) / questions.length) * 100;
-
   const selectedSentence = useMemo((): SpeakingOption | null => {
     if (currentQuestion.type === "listening_mc") {
       if (showResult) {
@@ -600,8 +595,6 @@ export default function LessonContent({
         totalCount={questions.length}
         onClose={() => setExitConfirmVisible(true)}
       />
-
-      {/* Main content */}
       <View style={styles.content}>
         <Animated.View
           style={[
@@ -634,7 +627,6 @@ export default function LessonContent({
             fadeAnim={fadeAnim}
           />
         </Animated.View>
-
         {hasListenedToAudio && (
           <Animated.View
             style={[
@@ -683,7 +675,6 @@ export default function LessonContent({
             )}
           </Animated.View>
         )}
-
         {isLoading && (
           <View style={styles.bottomSection}>
             <View style={styles.loadingContainer}>
@@ -699,8 +690,6 @@ export default function LessonContent({
             </View>
           </View>
         )}
-
-        {/* Feedback view */}
         {showResult && selectedSentence && (
           <Animated.View
             style={[
@@ -731,8 +720,6 @@ export default function LessonContent({
           </Animated.View>
         )}
       </View>
-
-      {/* Sentence Breakdown Card */}
       {currentQuestion.type === "listening_mc" &&
         !isLoading &&
         hasListenedToAudio && (

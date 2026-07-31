@@ -11,7 +11,6 @@ type AuthContextType = {
   premiumExpiresAt: string | null;
   refreshProfile: () => Promise<void>;
 };
-
 export const AuthContext = createContext<AuthContextType>({
   session: null,
   user: null,

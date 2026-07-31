@@ -3,7 +3,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 const STATS_KEY = "lesson_progress";
 
 export interface LessonProgress {
-  [lessonId: string]: number; // lessonID -> completionCount
+  [lessonId: string]: number;
 }
 
 const readProgress = async (): Promise<LessonProgress> => {

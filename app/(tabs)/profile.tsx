@@ -48,12 +48,10 @@ export default function ProfileContent() {
         >
           <ThemedText style={styles.headerTitle}>Profile</ThemedText>
         </View>
-
         <ScrollView
           contentContainerStyle={styles.scrollContainer}
           showsVerticalScrollIndicator={false}
         >
-          {/* Profile Info Card */}
           <View
             style={[
               styles.profileCard,
@@ -80,8 +78,6 @@ export default function ProfileContent() {
               {user?.email}
             </ThemedText>
           </View>
-
-          {/* Statistics */}
           <View style={styles.statsRow}>
             <View style={styles.statItem}>
               <View style={styles.statValueContainer}>
@@ -104,14 +100,12 @@ export default function ProfileContent() {
                 minutes spoken
               </ThemedText>
             </View>
-
             <View
               style={[
                 styles.statSeparator,
                 { backgroundColor: Colors.borderColor },
               ]}
             />
-
             <View style={styles.statItem}>
               <View style={styles.statValueContainer}>
                 <ThemedText style={styles.statValue}>0</ThemedText>
@@ -123,8 +117,6 @@ export default function ProfileContent() {
               </ThemedText>
             </View>
           </View>
-
-          {/* Premium card */}
           <TouchableOpacity
             style={[
               styles.premiumCard,
@@ -153,8 +145,6 @@ export default function ProfileContent() {
             </View>
             <Ionicons name="chevron-forward" size={20} color="#FFF" />
           </TouchableOpacity>
-
-          {/* Settings Section */}
           <View style={styles.section}>
             <ThemedText style={styles.sectionTitle}>Settings</ThemedText>
             <View
@@ -218,8 +208,6 @@ export default function ProfileContent() {
               </TouchableOpacity>
             </View>
           </View>
-
-          {/* Sign Out Button */}
           <TouchableOpacity
             onPress={handleSignOut}
             style={[styles.signOutButton, { borderColor: Colors.borderColor }]}
@@ -229,7 +217,6 @@ export default function ProfileContent() {
           </TouchableOpacity>
         </ScrollView>
       </View>
-
       <Paywall
         visible={paywallVisible}
         onClose={() => setPaywallVisible(false)}

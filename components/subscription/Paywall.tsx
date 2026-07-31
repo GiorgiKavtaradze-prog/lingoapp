@@ -140,7 +140,6 @@ export function Paywall({
           style={styles.gradient}
           locations={[0, 0.4, 1]}
         />
-
         <View style={styles.header}>
           <Pressable style={styles.closeButton} onPress={onClose}>
             <Ionicons name="close" size={24} color={"#fff"} />
@@ -148,21 +147,17 @@ export function Paywall({
           <Text style={styles.headerTitle}>Go Premium</Text>
           <Text style={styles.headerSpacer} />
         </View>
-
         <ScrollView
           style={styles.scrollView}
           contentContainerStyle={styles.scrollContent}
           showsVerticalScrollIndicator={false}
         >
-          {/* Header */}
           <View style={styles.introSection}>
             <Text style={styles.title}>
               Join over <Text style={styles.highlight}>5 million</Text> users
             </Text>
             <Text style={styles.subtitle}>leaning with Convo!</Text>
           </View>
-
-          {/* Features */}
           <View style={styles.featuresContainer}>
             {features.map((feature, index) => (
               <View key={index} style={styles.featureCard}>
@@ -180,8 +175,6 @@ export function Paywall({
               </View>
             ))}
           </View>
-
-          {/* Billing cycle toggle */}
           <View style={styles.toggleContainer}>
             <Pressable
               style={[
@@ -225,8 +218,6 @@ export function Paywall({
               </Text>
             </Pressable>
           </View>
-
-          {/* Plans */}
           <View style={styles.planCard}>
             {selectedPlan.recommended && (
               <View style={styles.recommendedBadge}>
@@ -254,8 +245,6 @@ export function Paywall({
               ))}
             </View>
           </View>
-
-          {/* CTA button */}
           <Pressable
             style={[styles.ctaButton, isStartingTrial && { opacity: 0.7 }]}
             onPress={handleStartTrial}
@@ -271,14 +260,10 @@ export function Paywall({
               {isStartingTrial ? "Starting..." : "Start my free week"}
             </Text>
           </Pressable>
-
-          {/* Footer */}
           <Text style={styles.footer}>Try 7 days free. Cancel anytime.</Text>
           <Text style={styles.footerNote}>
             We'll send you a reminder before your trial ends.
           </Text>
-
-          {/* Rating */}
           <View style={styles.rating}>
             <View style={styles.stars}>
               {[...Array(5)].map((_, i) => (
@@ -290,8 +275,6 @@ export function Paywall({
               10.000+ reviews on App Store
             </Text>
           </View>
-
-          {/* Testimonial */}
           <View style={styles.testimonial}>
             <Text style={styles.testimonialText}>
               Convo has the best curriculum among all the language
@@ -301,8 +284,6 @@ export function Paywall({
               - App Store User from South Korea
             </Text>
           </View>
-
-          {/* Legal links */}
           <View style={styles.legalLinks}>
             <Pressable>
               <Text style={styles.legalLink}>Restore Purchase</Text>
@@ -316,7 +297,6 @@ export function Paywall({
               <Text style={styles.legalLink}>Privacy Policy</Text>
             </Pressable>
           </View>
-
           <View style={styles.bottomSpacing}></View>
         </ScrollView>
       </SafeAreaView>

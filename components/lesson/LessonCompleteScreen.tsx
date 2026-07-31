@@ -94,8 +94,6 @@ export default function LessonCompleteScreen({
             {getPerformanceMessage()}
           </ThemedText>
         </Animated.View>
-
-        {/* Accuracy Card */}
         <Animated.View
           style={[
             styles.accuracyCard,
@@ -129,8 +127,6 @@ export default function LessonCompleteScreen({
             </ThemedText>
           </View>
         </Animated.View>
-
-        {/* Questions to review */}
         {lessonStats.wrongQuestions &&
           lessonStats.wrongQuestions.length > 0 && (
             <Animated.View style={[styles.wrongSection, { opacity: fadeAnim }]}>
@@ -196,8 +192,6 @@ export default function LessonCompleteScreen({
             </Animated.View>
           )}
       </ScrollView>
-
-      {/* Action Buttons */}
       <Animated.View
         style={[
           styles.actionButtons,
@@ -219,7 +213,6 @@ export default function LessonCompleteScreen({
             <Ionicons name="arrow-forward" size={20} color="#ffffff" />
           </LinearGradient>
         </TouchableOpacity>
-
         {lessonStats.wrongQuestions &&
           lessonStats.wrongQuestions.length > 0 && (
             <TouchableOpacity
@@ -237,7 +230,6 @@ export default function LessonCompleteScreen({
             </TouchableOpacity>
           )}
       </Animated.View>
-
       <ConfettiCannon
         ref={confettiRef}
         count={200}

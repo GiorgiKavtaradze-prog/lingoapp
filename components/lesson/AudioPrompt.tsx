@@ -120,7 +120,6 @@ export default function AudioPrompt({
       ) : (
         <AudioWaveform isPlaying={isPlaying} />
       )}
-
       <View
         style={[
           styles.promptTextContainer,

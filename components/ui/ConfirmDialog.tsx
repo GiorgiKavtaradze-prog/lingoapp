@@ -38,7 +38,6 @@ export default function ConfirmDialog({
           {description ? (
             <ThemedText style={styles.description}>{description}</ThemedText>
           ) : null}
-
           <View style={styles.actions}>
             <Pressable
               style={[styles.button, styles.cancel]}
@@ -46,7 +45,6 @@ export default function ConfirmDialog({
             >
               <ThemedText type="defaultSemiBold">{cancelLabel}</ThemedText>
             </Pressable>
-
             <Pressable
               style={[
                 styles.button,

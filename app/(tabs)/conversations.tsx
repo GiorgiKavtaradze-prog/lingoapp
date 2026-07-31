@@ -203,7 +203,6 @@ export default function ConversationsScreen() {
               </View>
             </TouchableOpacity>
           )}
-
           <TouchableOpacity
             style={[styles.freeTalkCard, { borderColor: Colors.borderColor }]}
             onPress={handleCreateCustom}
@@ -223,8 +222,6 @@ export default function ConversationsScreen() {
               <Ionicons name="color-wand" size={32} color="#A855F7" />
             </View>
           </TouchableOpacity>
-
-          {/* Scenarios grid */}
           <View style={styles.gridContainer}>
             {[...customScenarios, ...COURSE_DATA.scenarios].map((scenario) => (
               <TouchableOpacity
@@ -290,8 +287,6 @@ export default function ConversationsScreen() {
           </View>
         </ScrollView>
       </View>
-
-      {/* Scenario Detail Modal */}
       <Modal
         visible={!!selectedScenario}
         animationType="slide"
@@ -359,7 +354,6 @@ export default function ConversationsScreen() {
                       color={Colors.primaryAccentColor}
                     />
                   </View>
-
                   <ThemedText type={"title"} style={styles.modalTitle}>
                     {selectedScenario?.title}
                   </ThemedText>
@@ -375,7 +369,6 @@ export default function ConversationsScreen() {
                       {selectedScenario?.description}
                     </ThemedText>
                   </View>
-
                   <View style={styles.guidelinesCard}>
                     <ThemedText
                       type="defaultSemiBold"
@@ -414,7 +407,6 @@ export default function ConversationsScreen() {
                       </ThemedText>
                     </View>
                   </View>
-
                   <View style={styles.section}>
                     <ThemedText
                       type="defaultSemiBold"
@@ -433,7 +425,6 @@ export default function ConversationsScreen() {
                       </ThemedText>
                     </View>
                   </View>
-
                   <View style={styles.section}>
                     <ThemedText
                       type="defaultSemiBold"
@@ -460,7 +451,6 @@ export default function ConversationsScreen() {
                       </View>
                     ))}
                   </View>
-
                   <TouchableOpacity
                     style={[
                       styles.phrasebookButton,
@@ -495,7 +485,6 @@ export default function ConversationsScreen() {
                 </>
               )}
             </ScrollView>
-
             {!isPhrasebookOpen && (
               <View
                 style={[styles.footer, { borderTopColor: Colors.borderColor }]}
@@ -514,8 +503,6 @@ export default function ConversationsScreen() {
           </SafeAreaView>
         </View>
       </Modal>
-
-      {/* Custom Conversation Modal */}
       <Modal
         visible={isCreatingCustom}
         animationType="slide"
@@ -555,7 +542,6 @@ export default function ConversationsScreen() {
                 <ThemedText type="defaultSemiBold">Create</ThemedText>
                 <View style={{ width: 40 }}></View>
               </View>
-
               <ScrollView
                 contentContainerStyle={styles.modalContent}
                 keyboardShouldPersistTaps="handled"
@@ -606,7 +592,6 @@ export default function ConversationsScreen() {
                       onChangeText={setCustomAiRole}
                     />
                   </View>
-
                   <View
                     style={[
                       styles.inputContainer,
@@ -642,7 +627,6 @@ export default function ConversationsScreen() {
                   </View>
                 </View>
               </ScrollView>
-
               <View
                 style={[styles.footer, { borderTopColor: Colors.borderColor }]}
               >
@@ -666,7 +650,6 @@ export default function ConversationsScreen() {
           </SafeAreaView>
         </View>
       </Modal>
-
       <Paywall
         visible={paywallVisible}
         onClose={() => setPaywallVisible(false)}
